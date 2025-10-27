@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Police Incident Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>COP - VIEW</h2>
+        <nav id="sheet-nav"></nav>
+    </div>
+    <main class="main-content">
+        <div id="welcome-message">
+            <h1>Welcome to the Dashboard</h1>
+            <p>Please select a Sheet from the menu to get started.</p>
+        </div>
+        <div id="dashboard-container" class="hidden">
+            
+            <div class="dashboard-header">
+                <h1 id="dashboard-title">Police Incident Blotter</h1>
+                <div class="header-controls">
+                    <div class="filter-container">
+                        <label>Filter by PS Name:</label>
+                        <div id="multiselect-filter" class="multiselect-container">
+                            <div class="select-box">
+                                <span class="selected-options">All PS Names</span>
+                                <div class="arrow"></div>
+                            </div>
+                            <div id="ps-name-checkboxes" class="checkboxes hidden">
+                                </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="kpi-container" class="kpi-grid"></div>
+
+            <div id="charts-grid" class="charts-grid"></div>
+
+            <div id="table-container" class="table-container">
+                <h3>Incident Details</h3>
+                <table id="incident-table">
+                    <thead></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+        <div id="loader" class="loader-container hidden">
+            <div class="loader"></div>
+        </div>
+        <div id="error-container" class="error-message hidden"></div>
+    </main>
+    <script src="js/main.js" type="module"></script>
+</body>
+</html>
